@@ -1,0 +1,22 @@
+{
+    "authentication": {
+        "registration": true,
+        "login": true,
+        "me_endpoint": true,
+        "token_refresh": false,
+        "logout": true
+    },
+    "search": {
+        "search_providers": false,
+        "search_reviews": false,
+        "search_all": false,
+        "trending_searches": false,
+        "popular_providers": false
+    },
+    "admin": {
+        "admin_stats": false,
+        "reward_candidates": false,
+        "feature_flags": false,
+        "admin_access_control": true
+    }
+}
